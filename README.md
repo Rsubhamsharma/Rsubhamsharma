@@ -49,14 +49,23 @@ I ship full-stack products end to end — from the login screen<br>to the API be
 
 ### Experience
 
-<table>
-<tr><td width="22%" valign="top"><b>Sep – Nov 2026</b><br>Chennai · Remote</td>
-<td valign="top"><b>Shnoor International LLC</b> — Software Engineer Intern<br><br>Owned the CRM's authentication, backend and security; then optimised the frontend it sat behind. The full stack, not a slice of it.</td></tr>
-<tr><td valign="top"><b>Feb – Apr 2026</b></td>
-<td valign="top"><b>Dropwing Groups</b> — Intern<br><br>Production web work in a live team workflow — shipping features, not tutorials.</td></tr>
-<tr><td valign="top"><b>Jan – Feb 2026</b></td>
-<td valign="top"><b>KRDS India</b> — Intern<br><br>First industry codebase. Learned how real projects are structured, reviewed and delivered.</td></tr>
-</table>
+> **Sep – Nov 2026 · Chennai, Remote**
+>
+> **Shnoor International LLC** — Software Engineer Intern
+>
+> Owned the CRM's authentication, backend and security; then optimised the frontend it sat behind. The full stack, not a slice of it.
+
+> **Feb – Apr 2026**
+>
+> **Dropwing Groups** — Intern
+>
+> Production web work in a live team workflow — shipping features, not tutorials.
+
+> **Jan – Feb 2026**
+>
+> **KRDS India** — Intern
+>
+> First industry codebase. Learned how real projects are structured, reviewed and delivered.
 
 ### Tech stack
 
