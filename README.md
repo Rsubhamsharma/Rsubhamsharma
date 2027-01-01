@@ -20,19 +20,15 @@ I ship full-stack products end to end — from the login screen<br>to the API be
 
 ### Featured work
 
-#### [create-app-structure](https://github.com/Rsubhamsharma/create-app-structure)
-Scaffolding CLI published on npm. One command sets up a complete project structure.
+<div align="center">
 
-`npm create app-structure@latest`
+<a href="https://github.com/Rsubhamsharma/create-app-structure"><img src="./assets/card1.svg" width="49%" alt="create-app-structure"></a>
+<a href="https://context-vault-mcp.vercel.app"><img src="./assets/card2.svg" width="49%" alt="Context Vault"></a>
 
-#### [Context Vault](https://context-vault-mcp.vercel.app)
-Live MCP tool for managing context in AI workflows. Deployed and in use.
+<img src="./assets/card3.svg" width="49%" alt="Hirely">
+<img src="./assets/card4.svg" width="49%" alt="GeoAI Land Intelligence">
 
-#### Hirely
-Job portal that aggregates multiple job boards into a single, normalised feed. Built the aggregator pipeline.
-
-#### GeoAI Land Intelligence
-AI-powered land intelligence and acquisition management system. Final-year project, Vel Tech Multi Tech.
+</div>
 
 ### Experience
 
