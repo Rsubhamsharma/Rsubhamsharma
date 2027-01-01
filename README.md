@@ -1,18 +1,36 @@
-# 💫 About Me:
-🔭 I’m currently working on: Personal projects using the MERN stack, focusing on clean architecture and scalable UI.<br><br>👯 I’m looking to collaborate on: Open‑source MERN projects, React Native apps, or anything involving modern JavaScript tooling.<br><br>🤝 I’m looking for help with: Improving my backend architecture skills to the industry level, optimizing performance, and mastering advanced React patterns.<br><br>🌱 I’m currently learning: React Native, Expo, NativeWind, and improving my debugging workflow across JS ecosystems.<br><br>💬 Ask me about: React, Node.js, Tailwind, debugging tricky build issues, or setting up clean developer workflows.<br><br>⚡ Fun fact: I break things on purpose just to understand how they work — and then fix them better than before.
+# Subham Sharma
 
+**Full Stack Developer (MERN) · Chennai, India**
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/subham-sharma-) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rssubham63@gmail.com) 
+I build production-style web apps — authentication, REST APIs, dashboards, and tools developers actually use.
 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Rsubhamsharma&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Rsubhamsharma&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Rsubhamsharma&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+[Portfolio](https://subhamsharma.in) · [LinkedIn](https://www.linkedin.com/in/subham-sharma-) · [LeetCode](https://leetcode.com/SubhamSharma2006) · [rssubham63@gmail.com](mailto:rssubham63@gmail.com)
+
+## Featured work
+
+| Project | What it is |
+|---|---|
+| **[create-app-structure](https://github.com/Rsubhamsharma/create-app-structure)** | Scaffolding CLI published on npm — `npm create app-structure@latest` |
+| **[Context Vault](https://context-vault-mcp.vercel.app)** | Live MCP context tool for AI workflows |
+| **Hirely** | Job portal aggregating multiple job boards into one clean feed |
+| **GeoAI Land Intelligence** | Final-year project — AI-powered land intelligence & acquisition management system |
+
+## Experience
+
+- **Shnoor International LLC** — Software Engineer Intern · built authentication, backend and security for a CRM, optimised the frontend
+- **Dropwing Groups** — Intern
+- **KRDS India** — Intern
+
+## Stack
+
+React · Node.js · Express · MongoDB · TypeScript · JavaScript · Tailwind CSS · Docker · AWS · Java · Git
+
+## Currently
+
+- Final-year B.E. CSE, Vel Tech Multi Tech (graduating April 2027)
+- Learning advanced Java, Spring Boot, microservices and Kubernetes
+- Daily DSA practice in Java
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Rsubhamsharma&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<sub>Open to full-stack roles and collaborations. Reach me at rssubham63@gmail.com</sub>
