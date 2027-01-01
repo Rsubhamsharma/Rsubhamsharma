@@ -38,7 +38,7 @@ I ship full-stack products end to end — from the login screen<br>to the API be
 >
 > Owned the CRM's authentication, backend and security; then optimised the frontend it sat behind. The full stack, not a slice of it.
 
-> **Feb – Apr 2026**
+> **Feb – Aug 2026**
 >
 > **Dropwing Groups** — Intern
 >
