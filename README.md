@@ -20,32 +20,15 @@ I ship full-stack products end to end — from the login screen<br>to the API be
 
 ### Featured work
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<div align="center">
 
-<b><a href="https://github.com/Rsubhamsharma/create-app-structure">create-app-structure</a></b><br><br>Scaffolding CLI published on npm. One command sets up a complete project structure.<br><br><code>npm create app-structure@latest</code>
+<a href="https://github.com/Rsubhamsharma/create-app-structure"><img src="./assets/card1.svg" width="49%" alt="create-app-structure"></a>
+<a href="https://context-vault-mcp.vercel.app"><img src="./assets/card2.svg" width="49%" alt="Context Vault"></a>
 
-</td>
-<td width="50%" valign="top">
+<img src="./assets/card3.svg" width="49%" alt="Hirely">
+<img src="./assets/card4.svg" width="49%" alt="GeoAI Land Intelligence">
 
-<b><a href="https://context-vault-mcp.vercel.app">Context Vault</a></b><br><br>Live MCP tool for managing context in AI workflows.<br><br>Deployed and in use.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<b>Hirely</b><br><br>Job portal that aggregates multiple job boards into a single, normalised feed.<br><br>Built the aggregator pipeline.
-
-</td>
-<td width="50%" valign="top">
-
-<b>GeoAI Land Intelligence</b><br><br>AI-powered land intelligence and acquisition management system.<br><br>Final-year project, Vel Tech Multi Tech.
-
-</td>
-</tr>
-</table>
+</div>
 
 ### Experience
 
