@@ -23,9 +23,9 @@ I ship full-stack products end to end — from the login screen<br>to the API be
 <div align="center">
 
 <a href="https://github.com/Rsubhamsharma/create-app-structure"><img src="./assets/card1.svg" width="49%" alt="create-app-structure"></a>
-<a href="https://context-vault-mcp.vercel.app"><img src="./assets/card2.svg" width="49%" alt="Context Vault"></a>
+<a href="https://github.com/Rsubhamsharma/context-vault-mcp"><img src="./assets/card2.svg" width="49%" alt="Context Vault"></a>
 
-<img src="./assets/card3.svg" width="49%" alt="Hirely">
+<a href="https://github.com/Rsubhamsharma/Hirely-JobPortal"><img src="./assets/card3.svg" width="49%" alt="Hirely"></a>
 <img src="./assets/card4.svg" width="49%" alt="GeoAI Land Intelligence">
 
 </div>
